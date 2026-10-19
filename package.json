@@ -1,7 +1,7 @@
 {
-  "name": "just-dev.org",
+  "name": "alexkydanov-com",
   "version": "1.0.0",
-  "description": "just agency website",
+  "description": "alexkydanov.com personal website",
   "main": "gulpfile.js",
   "dependencies": {
     "gulp": "^4.0.2",
@@ -22,12 +22,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/saniola/just.git"
+    "url": "git+https://github.com/saniola/alexkydanov-com.git"
   },
   "author": "saniola",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/saniola/just/issues"
+    "url": "https://github.com/saniola/alexkydanov-com/issues"
   },
-  "homepage": "https://github.com/saniola/just#readme"
+  "homepage": "https://github.com/saniola/alexkydanov-com#readme"
 }
