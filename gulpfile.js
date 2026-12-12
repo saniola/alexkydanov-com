@@ -1,5 +1,5 @@
 const gulp= require('gulp');
-const sass = require('gulp-sass');
+const sass = require('gulp-sass')(require('sass'));
 const autoprefixer = require('gulp-autoprefixer');
 const concatCss = require('gulp-concat-css');
 const cleanCSS = require('gulp-clean-css');
@@ -7,8 +7,6 @@ const sourcemaps = require('gulp-sourcemaps');
 const browserSync = require('browser-sync').create();
 const uglify = require('gulp-uglify');
 const concat = require('gulp-concat');
-
-sass.compiler = require('node-sass');
 
 function html(done) {
   gulp.src('client/*.html')

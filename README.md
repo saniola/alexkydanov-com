@@ -12,7 +12,7 @@ Static personal website for alexkydanov.com, built with Gulp, SCSS, and vanilla 
 ## Stack
 
 - Gulp 4 for build automation
-- node-sass / gulp-sass for SCSS compilation
+- Dart Sass / gulp-sass for SCSS compilation
 - BrowserSync for development server
 
 ## Project structure
@@ -27,9 +27,11 @@ build/            # compiled output (CSS bundle, JS bundle, HTML)
 
 ## Run locally
 
+Use Node.js 24 and npm 11.
+
 ```bash
-npm install
-gulp
+npm ci --include=dev
+./node_modules/.bin/gulp
 ```
 
 Starts BrowserSync dev server at http://localhost:3000 with file watching.
@@ -37,8 +39,6 @@ Starts BrowserSync dev server at http://localhost:3000 with file watching.
 ## Build
 
 ```bash
-npm install
-gulp html
-gulp css
-gulp js
+npm ci --include=dev
+./node_modules/.bin/gulp html css js
 ```

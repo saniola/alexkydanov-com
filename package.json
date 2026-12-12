@@ -6,11 +6,11 @@
   "dependencies": {
     "gulp": "^4.0.2",
     "gulp-autoprefixer": "^7.0.0",
-    "gulp-sass": "^4.0.2",
-    "node-sass": "^7.0.0"
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.109.0"
   },
   "devDependencies": {
-    "browser-sync": "^2.26.7",
+    "browser-sync": "^2.29.3",
     "gulp-clean-css": "^4.2.0",
     "gulp-concat": "^2.6.1",
     "gulp-concat-css": "^3.1.0",
@@ -29,5 +29,10 @@
   "bugs": {
     "url": "https://github.com/saniola/alexkydanov-com/issues"
   },
-  "homepage": "https://github.com/saniola/alexkydanov-com#readme"
+  "homepage": "https://github.com/saniola/alexkydanov-com#readme",
+  "overrides": {
+    "source-map-resolve": {
+      "decode-uri-component": "0.5.1"
+    }
+  }
 }
